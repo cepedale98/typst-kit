@@ -1,0 +1,58 @@
+# Royal Blue — mosaic pool blues with gold and terracotta (codename: royal).
+
+name: royal
+title: Royal Blue
+description: Roman-pool blues with gold and terracotta accents
+
+colors:
+  - key: dark
+    subkey: azurite
+    hex: "#071742"
+  - key: primary
+    subkey: blue-topaz
+    hex: "#1A4D94"
+  - key: secondary
+    subkey: pottery-clay
+    hex: "#AB6D48"
+  - key: accent
+    subkey: earth-yellow
+    hex: "#D5A25E"
+  - key: contrast
+    subkey: blue-macaw
+    hex: "#357CB6"
+  - key: light
+    subkey: lapis-lazuli
+    hex: "#072B6B"
+  - key: highlight
+    subkey: blue-macaw-light
+    hex: "#6199C6"
+  - key: deep
+    subkey: earth-yellow-deep
+    hex: "#B58A50"
+  - key: glow
+    subkey: azurite-glow
+    hex: "#455171"
+
+roles:
+  light:
+    primary: primary
+    secondary: secondary
+    accent: accent
+    background: "#F4F7FC"
+    background-alt: "#E8EEF6"
+    text: dark
+    text-muted: light
+    border: highlight
+    link: contrast
+    code-bg: "#EAF0F8"
+  dark:
+    primary: highlight
+    secondary: accent
+    accent: deep
+    background: dark
+    background-alt: light
+    text: "#E8EEF6"
+    text-muted: highlight
+    border: glow
+    link: highlight
+    code-bg: "#0C1F4A"

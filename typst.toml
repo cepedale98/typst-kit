@@ -1,0 +1,10 @@
+[package]
+name = "typst-kit"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["Your Name"]
+license = "MIT"
+description = "Personal Typst design system: palettes, theme, brand, info, report and handletter templates."
+repository = "https://github.com/cepedale98/typst-kit.git"
+keywords = ["template", "theme", "report", "handletter", "letter", "palette"]
+compiler = "0.15.0"

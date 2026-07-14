@@ -1,0 +1,5 @@
+# Deprecated: semantic colors now live in style/palettes/*.yaml
+# Kept so older docs that mention this path still find a pointer.
+# Prefer style/palettes/default.yaml and style/palettes/garden.yaml.
+
+# See style/palettes.typ to register additional palettes.

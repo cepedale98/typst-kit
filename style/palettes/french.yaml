@@ -1,0 +1,58 @@
+# French Walnut — dusk bookstore neutrals (codename: french).
+
+name: french
+title: French Walnut
+description: Moody teal-slate and walnut neutrals for dusk atmospheres
+
+colors:
+  - key: dark
+    subkey: raven-feather
+    hex: "#0D2225"
+  - key: primary
+    subkey: english-walnut
+    hex: "#452F29"
+  - key: secondary
+    subkey: freinacht-black
+    hex: "#294246"
+  - key: accent
+    subkey: robeson-rose
+    hex: "#655150"
+  - key: contrast
+    subkey: espresso
+    hex: "#221E1C"
+  - key: light
+    subkey: smog
+    hex: "#9F9F9D"
+  - key: highlight
+    subkey: english-walnut-light
+    hex: "#6E5D58"
+  - key: deep
+    subkey: smog-warm
+    hex: "#847473"
+  - key: glow
+    subkey: freinacht-glow
+    hex: "#5E7174"
+
+roles:
+  light:
+    primary: primary
+    secondary: secondary
+    accent: deep
+    background: "#F6F4F2"
+    background-alt: "#EBE8E5"
+    text: contrast
+    text-muted: accent
+    border: light
+    link: primary
+    code-bg: "#EFECEA"
+  dark:
+    primary: highlight
+    secondary: glow
+    accent: light
+    background: dark
+    background-alt: contrast
+    text: light
+    text-muted: deep
+    border: secondary
+    link: highlight
+    code-bg: "#161312"

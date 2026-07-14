@@ -1,0 +1,30 @@
+# Font families and type scale.
+# Prefer widely available system fonts; override locally if needed.
+
+body: "Liberation Serif"
+heading: "Liberation Sans"
+mono: "Liberation Mono"
+math: "New Computer Modern Math"
+
+# Handletter / scrapbook faces (load via --font-path templates/handletter/fonts)
+handletter:
+  body: "Patrick Hand"
+  heading: "Caveat"
+  emoji: "Noto Color Emoji"
+
+# Size scale (Typst length strings)
+sizes:
+  xs: "8pt"
+  sm: "9pt"
+  base: "11pt"
+  lg: "14pt"
+  xl: "18pt"
+  2xl: "22pt"
+  3xl: "28pt"
+
+weights:
+  regular: "regular"
+  medium: "medium"
+  bold: "bold"
+
+line-height: 1.5

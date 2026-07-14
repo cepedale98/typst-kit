@@ -1,0 +1,38 @@
+/// Handletter template module: show rule, chrome, and re-exported widgets.
+#import "template.typ": handletter
+#import "components/mod.typ": (
+  letter-fonts,
+  with-emoji,
+  mark,
+  hlink,
+  btn-link,
+  washi-tape,
+  photo-frame,
+  photo-placeholder,
+  text-with-photo,
+  dotted-background,
+  resolve-photo-size,
+  letterhead,
+  greeting,
+  signature,
+  day-date,
+  cite-frame,
+  note-frame,
+  schedule-list,
+  category-list,
+  meal-list,
+  letter-grid,
+  letter-row,
+  letter-aside,
+  set-debug-layout,
+  comparison-table,
+  progress-bar,
+)
+#import "../../widgets/mod.typ": (
+  mini-calendar,
+  checklist,
+  check-item,
+  todo-list,
+  song-showcase,
+  media-player,
+)

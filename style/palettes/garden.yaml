@@ -1,0 +1,71 @@
+# Garden — nature-inspired floral palette.
+# Exactly 9 colors with shared usage `key`s + display `subkey`s.
+
+name: garden
+title: Garden
+description: Apricot, copper tulip, blood orange, olive, sunshine, and burgundy wine
+
+# Shared keys (identical across all palettes): dark, primary, secondary, accent,
+# contrast, light, highlight, deep, glow
+colors:
+  - key: dark
+    subkey: burgundy-wine
+    hex: "#6A1F3A"
+    rgb: [106, 31, 58]
+    cmyk: [0, 71, 45, 58]
+  - key: primary
+    subkey: copper-tulip
+    hex: "#CE5A43"
+    rgb: [206, 90, 67]
+  - key: secondary
+    subkey: olive
+    hex: "#8A8635"
+    rgb: [138, 134, 53]
+    cmyk: [0, 3, 61, 46]
+  - key: accent
+    subkey: sunshine-yellow
+    hex: "#D9B552"
+    rgb: [217, 181, 82]
+    cmyk: [0, 16, 62, 15]
+  - key: contrast
+    subkey: blood-orange
+    hex: "#AB482D"
+    rgb: [171, 72, 45]
+  - key: light
+    subkey: apricot
+    hex: "#F09367"
+    rgb: [240, 147, 103]
+  - key: highlight
+    subkey: copper-tulip-light
+    hex: "#D87B69"
+  - key: deep
+    subkey: sunshine-deep
+    hex: "#B89A46"
+  - key: glow
+    subkey: burgundy-glow
+    hex: "#8F576B"
+
+# roles.* values are shared color keys (or #hex for paper mixes only)
+roles:
+  light:
+    primary: primary
+    secondary: secondary
+    accent: accent
+    background: "#FFFBF8"
+    background-alt: "#F7F0E8"
+    text: dark
+    text-muted: secondary
+    border: highlight
+    link: contrast
+    code-bg: "#F5EDE4"
+  dark:
+    primary: light
+    secondary: secondary
+    accent: accent
+    background: "#1A1214"
+    background-alt: "#2A1C22"
+    text: "#F7F0E8"
+    text-muted: highlight
+    border: contrast
+    link: light
+    code-bg: "#24181C"

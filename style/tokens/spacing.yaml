@@ -1,0 +1,22 @@
+# Spacing scale and page defaults.
+
+# Named spacing steps (Typst length strings)
+scale:
+  xs: "0.25em"
+  sm: "0.5em"
+  md: "1em"
+  lg: "1.5em"
+  xl: "2em"
+  2xl: "3em"
+
+page:
+  paper: "a4"
+  margin:
+    x: "2.5cm"
+    y: "2.5cm"
+  screen-margin:
+    x: "35pt"
+    y: "35pt"
+
+header-height: "2.5em"
+footer-height: "2em"

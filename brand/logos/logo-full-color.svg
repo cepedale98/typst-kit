@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" role="img" aria-label="Typst Kit">
+  <rect width="240" height="64" rx="8" fill="#1B4D6E"/>
+  <circle cx="32" cy="32" r="16" fill="#E8A838"/>
+  <text x="60" y="40" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Typst Kit</text>
+</svg>

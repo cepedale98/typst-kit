@@ -1,0 +1,11 @@
+# Placeholder brand metadata. Copy to brand.yaml and edit locally.
+# brand.yaml is gitignored — do not commit real overrides if they contain secrets.
+
+name: "Typst Kit"
+tagline: "Personal design system for Typst documents"
+min-logo-width: "4cm"
+
+logos:
+  full-color: "logos/logo-full-color.svg"
+  mono-light: "logos/logo-mono-light.svg"
+  mono-dark: "logos/logo-mono-dark.svg"

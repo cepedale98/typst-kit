@@ -1,0 +1,58 @@
+# Default — cool professional teal / slate / gold.
+
+name: default
+title: Default
+description: Cool teal, seafoam, gold, and slate professional palette
+
+colors:
+  - key: dark
+    subkey: ink
+    hex: "#1A1A1A"
+  - key: primary
+    subkey: deep-teal
+    hex: "#1B4D6E"
+  - key: secondary
+    subkey: seafoam
+    hex: "#2E7D6F"
+  - key: accent
+    subkey: gold
+    hex: "#E8A838"
+  - key: contrast
+    subkey: slate
+    hex: "#5C6670"
+  - key: light
+    subkey: mist
+    hex: "#D0D7DE"
+  - key: highlight
+    subkey: deep-teal-light
+    hex: "#5BA3C9"
+  - key: deep
+    subkey: gold-deep
+    hex: "#C58F30"
+  - key: glow
+    subkey: seafoam-glow
+    hex: "#58978C"
+
+roles:
+  light:
+    primary: primary
+    secondary: secondary
+    accent: accent
+    background: "#FFFFFF"
+    background-alt: "#F5F7FA"
+    text: dark
+    text-muted: contrast
+    border: light
+    link: primary
+    code-bg: "#F0F0F0"
+  dark:
+    primary: highlight
+    secondary: glow
+    accent: accent
+    background: "#1F1F1F"
+    background-alt: "#2A2A2A"
+    text: "#FFFFFF"
+    text-muted: light
+    border: "#404040"
+    link: highlight
+    code-bg: "#27292C"
